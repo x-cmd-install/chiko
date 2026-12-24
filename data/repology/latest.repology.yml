@@ -1,10 +1,22 @@
 - repo: homebrew
   srcname: chiko
   visiblename: chiko
-  version: 0.3.0
+  version: HEAD
   origversion: null
-  status: newest
+  status: rolling
   summary: Ultimate Beauty gRPC Client for your Terminal
+- repo: vaur
+  srcname: chiko-bin
+  binname: chiko-bin
+  visiblename: chiko-bin
+  version: 0.3.0
+  origversion: 0.3.0-1
+  status: newest
+  summary: gRPC client for the terminal
+  maintainers:
+    - ahp@aur
+  licenses:
+    - MIT
 - repo: aur
   srcname: chiko-bin
   binname: chiko-bin
@@ -20,7 +32,7 @@
 - repo: homebrew
   srcname: chiko
   visiblename: chiko
-  version: HEAD
+  version: 0.3.0
   origversion: null
-  status: rolling
+  status: newest
   summary: Ultimate Beauty gRPC Client for your Terminal
